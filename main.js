@@ -87,7 +87,7 @@ function createWindow() {
     x,
     y,
     // Without this, `npm start` shows the Electron logo in the taskbar.
-    icon: path.join(__dirname, "assets", "icon.ico"),
+    icon: path.join(__dirname, "assets", process.platform === "linux" ? "icon.png" : "icon.ico"),
     frame: false,
     transparent: true,
     alwaysOnTop: false,

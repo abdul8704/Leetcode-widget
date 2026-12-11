@@ -6,7 +6,8 @@
   "scripts": {
     "start": "electron .",
     "build": "echo \"no frontend build\"",
-    "dist": "electron-builder"
+    "dist": "electron-builder",
+    "dist:linux": "electron-builder --linux AppImage deb"
   },
   "devDependencies": {
     "electron": "^40.2.1",
@@ -42,7 +43,12 @@
       "target": "dmg"
     },
     "linux": {
-      "target": "AppImage"
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "icon": "assets/icon.png",
+      "maintainer": "abdul8704"
     }
   }
 }

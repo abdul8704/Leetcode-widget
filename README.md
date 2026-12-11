@@ -52,9 +52,23 @@ These warnings appear because the app has not been signed with a paid code-signi
 
 ---
 
-### macOS / Linux (build from source)
+### Linux
 
-There is no pre-built installer for macOS or Linux yet. You can build one yourself from source:
+Download a pre-built Linux package from the [**Latest Release**](https://github.com/abdul8704/Leetcode-widget/releases/latest):
+
+- **AppImage** (portable, x86_64): make it executable and launch it:
+  ```bash
+  chmod +x LeetCodeWidget-*.AppImage
+  ./LeetCodeWidget-*.AppImage
+  ```
+- **Debian/Ubuntu**: install the `.deb` package:
+  ```bash
+  sudo apt install ./leetcode-widget_*.deb
+  ```
+
+### macOS (build from source)
+
+There is no pre-built installer for macOS yet. You can build one yourself from source:
 
 #### Prerequisites
 
@@ -81,15 +95,11 @@ There is no pre-built installer for macOS or Linux yet. You can build one yourse
 
 4. **Find the installer** in the `release/` directory:
    - macOS → `.dmg` file
-   - Linux → `.AppImage` file
 
 5. **Install and run**
    - **macOS**: Open the `.dmg`, drag the app to **Applications**, and launch it. You may need to go to **System Preferences → Privacy & Security** and click **"Open Anyway"** since the app is unsigned.
-   - **Linux**: Make the AppImage executable and run it:
-     ```bash
-     chmod +x LeetCodeWidget-*.AppImage
-     ./LeetCodeWidget-*.AppImage
-     ```
+
+To build Linux packages specifically, run `npm run dist:linux`. This creates an AppImage and a Debian package in `release/`.
 
 ---
 
