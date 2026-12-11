@@ -25,7 +25,7 @@ jobs:
         run: npm ci
 
       - name: Build Linux packages
-        run: npm run dist:linux
+        run: npm run dist:linux -- --publish never
 
       - name: Publish Linux packages
         uses: softprops/action-gh-release@v2
